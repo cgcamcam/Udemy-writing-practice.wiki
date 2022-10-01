@@ -1,9 +1,10 @@
 # Table of Contents
 1. [Welcome](#Welcome-to-the-Udemy-writing-practice-wiki)
-2. 
+2. [Like i Said](##like-i-said)
 
 # Welcome to the Udemy-writing-practice wiki #
-## Like I said, its my wiki ## 
+## Like I said ## 
+### it's my wiki ###
 
 | color | size | length |
 --- | --- | ---
