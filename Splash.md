@@ -3,3 +3,6 @@
 
 | color | size | length |
 --- | --- | ---
+
+
+![tool to sync sound](https://github.com/cgcamcam/Udemy-writing-practice/blob/main/movie%20sound%20thing%202.jpg)
