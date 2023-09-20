@@ -19,11 +19,7 @@
 
 # Favorite-Song-Currently #
 [SKYLIGHT by Aimer](https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL)
-<div align ="left">
-<a href="https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL">
-<img src="https://img.https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL/o.jpg"style=width:100%;">
-</a>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0SAO_AfGwZY?si=9fHiPPIx4loLxTCo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 # Contact Info #
 Any questions, message me at [camerongibson139@gmail.ccom](mailto:camerongibson139@gmail.ccom)
