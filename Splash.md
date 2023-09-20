@@ -18,7 +18,7 @@
 ![tool to sync sound](https://github.com/cgcamcam/Udemy-writing-practice/blob/main/movie%20sound%20thing%202.jpg)
 
 # Favorite-Song-Currently #
-[SKYLIGHT by Aimer](https://www.youtube.com/watch?v=0SAO_AfGwZY&ab_channel=AimerOfficialYouTubeChannel)
+[SKYLIGHT by Aimer](https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL)
 <div align ="left">
 <a href="https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL">
 <img src="https://img.youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL/o.jpg"style=width:100%;">
