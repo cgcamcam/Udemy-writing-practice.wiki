@@ -8,6 +8,8 @@
 
 | color | size | length |
 --- | --- | ---
+| color list | size entry | length entry |
+| color list 2 | size entry 2 | length entry 2 |
 
 
 ![tool to sync sound](https://github.com/cgcamcam/Udemy-writing-practice/blob/main/movie%20sound%20thing%202.jpg)
