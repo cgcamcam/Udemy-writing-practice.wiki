@@ -21,7 +21,7 @@
 [SKYLIGHT by Aimer](https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL)
 <div align ="left">
 <a href="https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL">
-<img src="https://img.youtube/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL/o.jpg"style=width:100%;">
+<img src="https://img.https://youtu.be/0SAO_AfGwZY?si=kQbfMLA1r7eu9baL/o.jpg"style=width:100%;">
 </a>
 </div>
 
