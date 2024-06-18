@@ -18,4 +18,5 @@ You should already have an active Apple account and access to the iCloud website
 
 # Result
 Your calendar will have the New Event added.
+
 ![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/f92c3061-789d-46fc-ac3f-07efe487cdbb)
