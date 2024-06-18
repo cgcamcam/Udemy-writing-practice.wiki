@@ -7,6 +7,7 @@ You should already have an active Apple account and access to the iCloud website
 # Steps
 ![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/4a424a04-a0e3-4063-84ef-c3f4cd21033f)
 1. Select the [+] icon in the top right corner of the page. This will open the Add Event pop-up window.
+
 ![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/191316d9-bddf-4634-8cbd-e2079d801eff)
 
 2. Enter the title of your event.
