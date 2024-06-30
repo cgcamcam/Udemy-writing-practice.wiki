@@ -14,7 +14,7 @@ You need an active Apple account and ability to access iCloud.com website from a
 6. Set the alerts for reminders before your event starts.
 7. Finalize the event by hitting Add button on the bottom right corner.
 
-![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/191316d9-bddf-4634-8cbd-e2079d801eff)
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/7c8f7357-b304-48db-917f-c7f7aa269d57)
 
 ## Result
 Your calendar will have the New Event added.
