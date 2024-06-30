@@ -2,7 +2,7 @@
 This information will teach you how to create a calendar event for the iCloud Calendar using a web browser. 
 
 # Prerequisites 
-You should already have an active Apple account and access to the iCloud website.
+You need an active Apple account and ability to access the iCloud website from a web browser.
 
 # Steps
 ![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/4a424a04-a0e3-4063-84ef-c3f4cd21033f)
@@ -19,4 +19,5 @@ You should already have an active Apple account and access to the iCloud website
 # Result
 Your calendar will have the New Event added.
 
-![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/f92c3061-789d-46fc-ac3f-07efe487cdbb)
+![calendar event ss](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/725492b0-40be-4115-8846-e6c128ac1547)
+
