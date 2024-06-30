@@ -33,7 +33,7 @@ Your calendar has been updated with New Event added.
 4. Edit the End date and time.
 5. Finalize the event by hitting Save button on the bottom right corner.
 
-![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/89db22df-55ac-4870-8bfc-29714d90f964)
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/4af72e4b-66db-483b-bb45-eb97afab2549)
 
 
 ## Result
