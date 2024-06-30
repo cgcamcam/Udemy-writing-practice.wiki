@@ -22,7 +22,7 @@ You need an active Apple account and ability to access iCloud.com website from a
 ## Result
 Your calendar will have the New Event added.
 
-![calendar event ss](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/725492b0-40be-4115-8846-e6c128ac1547)
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/53d793b7-a5cf-4819-a9f1-bbe78fe0f4a5)
 
 # Task 2: How to Edit an Event 
 
