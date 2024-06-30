@@ -20,9 +20,9 @@ You need an active Apple account and ability to access iCloud.com website from a
 ![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/7c8f7357-b304-48db-917f-c7f7aa269d57)
 
 ## Result
-Your calendar will have the New Event added.
+Your calendar has been updated with New Event added.
 
-![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/97153d26-1086-4a32-8b9a-d2079f0c363e)
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/1c4c8479-45f8-4824-85ab-b2dc27cafaf8)
 
 # Task 2: How to Edit an Event 
 
@@ -37,6 +37,6 @@ Your calendar will have the New Event added.
 
 
 ## Result
-The event is updated with the new details.
+The event is updated with the new details on the event.
 
-![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/3f5ff101-6f73-43eb-a4e3-491e080e7810)
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/c6a026b7-9d49-4869-9610-d6d6c9f4620a)
