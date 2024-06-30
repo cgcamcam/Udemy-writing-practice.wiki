@@ -4,7 +4,10 @@ This information will teach you how to create a calendar event for the iCloud Ca
 # Prerequisites 
 You need an active Apple account and ability to access iCloud.com website from a web browser.
 
-## Task 1: How to Create an Event
+# Task 1: How to Create an Event
+
+## Steps
+
 ![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/4a424a04-a0e3-4063-84ef-c3f4cd21033f)
 
 1. Select the [+] icon in the top right corner of the page. This will open the Add Event pop-up window.
@@ -22,6 +25,18 @@ Your calendar will have the New Event added.
 ![calendar event ss](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/725492b0-40be-4115-8846-e6c128ac1547)
 
 # Task 2: How to Edit an Event 
-1.
-2.
-3. 
+
+## Steps
+1. Select the existing event you wish to edit. 
+2. Change the name of the event
+3. Edit the Start date and time. 
+4. Edit the End date and time.
+5. Finalize the event by hitting Save button on the bottom right corner.
+
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/89db22df-55ac-4870-8bfc-29714d90f964)
+
+
+## Result
+The event is updated with the new details.
+
+![image](https://github.com/cgcamcam/Udemy-writing-practice/assets/24967093/3f5ff101-6f73-43eb-a4e3-491e080e7810)
